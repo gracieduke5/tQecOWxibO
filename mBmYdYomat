@@ -1,0 +1,21 @@
+import random
+
+# Generate a list of 10 random numbers between 1 and 100
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+print(random_numbers)
+
+# Shuffle the list of numbers
+random.shuffle(random_numbers)
+print(random_numbers)
+
+# Generate a random string of length 15
+random_string = ''.join(random.choice('abcdefghijklmnopqrstuvwxyz') for _ in range(15))
+print(random_string)
+
+# Select a random element from the list of numbers
+random_element = random.choice(random_numbers)
+print(random_element)
+
+# Sort the list of numbers in descending order
+random_numbers.sort(reverse=True)
+print(random_numbers)
